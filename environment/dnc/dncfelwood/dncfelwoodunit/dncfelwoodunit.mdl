@@ -42,12 +42,12 @@ Light "Main_Key_Light" {
 	}
 	Intensity 6 {
 		Linear,
-		0: 5.5,
+		0: 6.05,
 		14000: 7.5,
 		16000: 7.5,
 		44000: 7.5,
 		45000: 7.5,
-		50000: 5.5,
+		50000: 6.05,
 	}
 	AmbColor 5 {
 		Linear,
@@ -57,7 +57,7 @@ Light "Main_Key_Light" {
 		43000: { 1, 1, 1 },
 		47000: {  1, 1, 1 },
 	}
-	static AmbIntensity 0.06,
+	static AmbIntensity 0.12,
 	static ShadowIntensity 0.09,
 	static ShadowCastingStart 0.0,
 	static ShadowCastingEnd 0.0,

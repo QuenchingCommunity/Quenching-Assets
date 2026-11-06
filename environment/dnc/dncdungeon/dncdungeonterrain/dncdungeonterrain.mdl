@@ -30,9 +30,9 @@ Light "Main_Key_Light" {
 	static AttenuationStart 80,
 	static AttenuationEnd 200,
 	static Color { 0.0156863, 0.282353, 0.984314 },
-	static Intensity 5.00,
+	static Intensity 6.5,
 	static AmbColor { 1, 1, 1 },
-	static AmbIntensity -0.20,
+	static AmbIntensity -0.05,
 }
 PivotPoints 1 {
 	{ 35.4894, -28.4967, 44.0325 },
